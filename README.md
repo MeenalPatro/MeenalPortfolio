@@ -52,3 +52,36 @@ npm run images
 This rebuilds the responsive WebP portraits and the social share image in `public/assets/`.
 
 **Stack:** React 18, TypeScript, Vite 6, Tailwind CSS 4, Framer Motion 11, Lenis.
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MeenalPatro&show_icons=true&theme=tokyonight&include_all_commits=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeenalPatro&layout=compact&theme=tokyonight" />
+</p>
+
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MeenalPatro&theme=tokyonight&hide_border=true" />
+</p>
+
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MeenalPatro&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MeenalPatro&theme=tokyo-night" width="100%" />
+</p>
+
